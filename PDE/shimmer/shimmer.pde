@@ -1,5 +1,11 @@
+// SHIMMER.PDE
+// Generates a lighting effect like god rays or deep sea cascades.
+// Press ENTER to regenerate frame.
+
 int WINDOW_SIZE = 1024;
 
+// A ray has a falloff curve described by (y = 1 - x^f),
+// where x = 0..1 represent the middle to the left/right edges of the ray
 float GRADIENT_FLATNESS = 3;
 
 int NUM_RAYS = 20;
@@ -10,8 +16,8 @@ int RAY_MAX_X = 1200;
 float RAY_MAX_WIDTH = 200;
 float RAY_MAX_STRENGTH = 50;
 
-float RAY_MIN_WIDTH = 2;
-float RAY_MIN_STRENGTH = 1;
+float RAY_MIN_WIDTH = 10;
+float RAY_MIN_STRENGTH = 3;
 
 PGraphics gradient;
 
